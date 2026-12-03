@@ -27,7 +27,7 @@ Based in A Coruña, Galicia (Spain). Open to front-end roles and freelance proje
 | **Multi-step Form** — Vite, TypeScript, Vitest | Four-step subscription flow with validation, add-ons and an order summary | [Live site](https://multi-step-form-phi.vercel.app) · [Code](https://github.com/dimetuuna/multi-step-form) |
 | **IP Address Tracker** — Vite, Leaflet | IP and domain geolocation on an interactive map | [Live site](https://ip-address-tracker-master-ochre.vercel.app) · [Code](https://github.com/dimetuuna/ip-address-tracker) |
 
-More projects — including the Blog Preview Card and Rock, Paper, Scissors — in the [full portfolio](https://dimetuuna.github.io/portfolio/).
+More projects — including [Blog Preview Card](https://github.com/dimetuuna/blog-preview-card) and [Rock, Paper, Scissors](https://github.com/dimetuuna/rock-paper-scissors-game) — in the [full portfolio](https://dimetuuna.github.io/portfolio/).
 
 ## Stack
 
